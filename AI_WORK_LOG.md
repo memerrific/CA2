@@ -23,6 +23,14 @@ After making any change:
 ## Entry template
 
 ```text
+### 2026-11-05 Europe/London — Claude (reference review)
+
+- Commit: included in this commit
+- Files changed: `WEBSITE_ROADMAP.md` (new)
+- Completed: Reviewed youroption.co.uk (Option Energy Solutions) as a reference. Notes, "fix now" items, "can do now" items and a "Later: only once it is true" table are in `WEBSITE_ROADMAP.md`. No website pages changed.
+- Rule from Callum: do not put anything on the site that CA2 doesn't have yet (MCS, review counts or ratings, awards, Heat Geek Elite, approved-installer status). Park those in the roadmap's Later table.
+- Pending / hand-over: Callum to confirm the footer "LCL Awards" logo, approve the Littlehampton grant wording fix, and send the Ordo site address. Read `WEBSITE_ROADMAP.md` before adding trust, review or pricing content.
+
 ### 2026-10-25 Europe/London — Claude (process cards)
 
 - Commit: included in this commit
