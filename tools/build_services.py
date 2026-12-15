@@ -30,7 +30,7 @@ SERVICES = [
             "Commissioning, balancing and a clear handover",
         ],
         approach="We design for the lowest flow temperature the house allows, because every degree lower makes the heat pump more efficient. That usually means checking every radiator, upsizing only where needed, and balancing the system properly. We're Heat Geek trained, and that design-first approach is how we work.",
-        note="CA2 is working towards MCS certification. Boiler Upgrade Scheme grants require an MCS-certified installer, so we'll explain at the outset how grant eligibility applies to your project.",
+        note="CA2 is working towards its own MCS certification. In the meantime we install heat pumps through our partnership with Nu-Heat, who are MCS certified, so eligible customers can still claim the Boiler Upgrade Scheme grant. We'll check eligibility with you at the start.",
         guides=[("blog-heat-pump-ready.html", "Is your system heat-pump ready?"), ("blog-radiator-sizing.html", "Do radiators need changing for a heat pump?"), ("blog-how-heat-pumps-work.html", "How a heat pump works"), ("blog-dynamic-trvs.html", "Self-balancing radiator valves")],
         faqs=[
             ("Will a heat pump heat my house properly?", "Yes, when the system is designed for it. Most comfort problems come from undersized radiators, poor balancing or high flow temperatures, not from the heat pump itself."),

@@ -51,7 +51,7 @@ LOCAL = {
         notes=[
             ("Oil heating", "We are OFTEC qualified for oil boiler servicing and replacement in the villages around Littlehampton and Arundel."),
             ("Heat pumps on the coast", "Coastal homes need heat pumps with corrosion protection and placement that keeps salt spray and noise in mind."),
-            ("Off-gas grants", "Homes switching from oil can currently get a larger Boiler Upgrade Scheme grant towards a heat pump. We explain how this works."),
+            ("Off-gas grants", "Homes switching from oil may be eligible for a larger Boiler Upgrade Scheme grant towards a heat pump. We install through our partnership with Nu-Heat, who are MCS certified, so eligible customers can still claim it. We'll check eligibility with you at the start."),
         ],
         nearby=["Rustington", "Angmering", "East Preston", "Arundel", "Wick"],
     ),

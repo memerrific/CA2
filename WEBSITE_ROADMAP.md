@@ -19,7 +19,7 @@ Keep CA2's charcoal-and-orange look and engineering-led tone. Don't copy Option'
 ## Fix now: things on the CA2 site that may over-promise
 
 - [x] **"LCL Awards" logo**: confirmed, Callum is LCL approved. Keep it.
-- [ ] **Littlehampton town page, "Off-gas grants" card** (`tools/build_towns.py`). It reads as if CA2 can get customers the Boiler Upgrade Scheme grant. Reword to match `heat-pumps.html`: grants need an MCS-certified installer, and CA2 is working towards MCS.
+- [x] **Grant wording**: Callum installs heat pumps through Nu-Heat (MCS certified), covering every heat pump job whatever the brand, so eligible customers can claim the Boiler Upgrade Scheme grant. Heat pumps, Systems and Littlehampton pages updated (December 2026).
 - [ ] **"Reply within one working day"** is still on the town pages. Keep it only if Callum can always meet it.
 - [ ] Service and town pages still have the old trust list. Bring them in line with the homepage (Established 2019, Heat Geek trained, Level 3 heat pump qualified, OFTEC certified, G3, Water Regulations).
 

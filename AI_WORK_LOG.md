@@ -23,6 +23,14 @@ After making any change:
 ## Entry template
 
 ```text
+### 2026-12-15 Europe/London — Claude (grant wording)
+
+- Commit: included in this commit
+- Files changed: `tools/build_services.py`, `tools/build_towns.py`, `heat-pumps.html`, `heating-engineer-littlehampton.html` (regenerated), `systems.html`, `WEBSITE_ROADMAP.md`
+- Completed: CA2 installs heat pumps through its partnership with Nu-Heat (MCS certified); this covers every heat pump job, any brand. Site now says eligible customers can claim the Boiler Upgrade Scheme grant through that route, while CA2 works towards its own MCS. Do not say CA2 itself is MCS certified.
+- Checks performed: generators dry-run first showed no drift from the committed pages.
+- Deployment: pushed to `main`.
+
 ### 2026-12-15 Europe/London — Claude (launch fixes)
 
 - Commit: included in this commit
