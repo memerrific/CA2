@@ -180,7 +180,7 @@ def build():
         </div>
       </section>
       <section class="seo-trust-strip"><div class="wrap"><strong>Work in {name}?</strong><span>Send the essentials today. We aim to reply within one working day.</span><a href="book.html">Book a service →</a></div></section>"""
-        html = page(slug=page_slug, title=f"Heating Engineer in {name} | CA2 Mechanical &amp; Electrical",
+        html = page(slug=page_slug, title=f"Heating Engineer in {name} | CA2",
                     description=f"Heating, heat pumps, oil boilers, hot water and plumbing in {plain} and nearby. Designed and installed by CA2. Call 07507 038346.",
                     body=body, crumbs=[("Areas", None), (name, None)], schema=schema, image=d["image"])
         open(f"{page_slug}.html", "w", encoding="utf-8").write(html)

@@ -23,6 +23,15 @@ After making any change:
 ## Entry template
 
 ```text
+### 2026-12-15 Europe/London — Claude (SEO, AEO, GEO)
+
+- Commit: included in this commit
+- Files changed: `tools/seo.py` (new), `llms.txt` (new), `favicon.ico`, `assets/favicon-32.png`, `assets/apple-touch-icon.png`, `assets/icon-512.png` (new), `about.html` ("CA2 at a glance" box), `index.html` (title), `tools/build_towns.py` (shorter titles), `styles.css` (`.quick-answer`, `.glance`), `README.md`, all pages (icons, JSON-LD, asset version 20261215-2)
+- Completed: Favicon from the logo mark. Homepage business JSON-LD (HVACBusiness/Plumber, founder Callum Anscombe, credentials, areas; no MCS, reviews or awards). BreadcrumbList on 35 pages, Article on all 17 guides. "Quick answer" box under each guide lead (text lives in `tools/seo.py`, keep consistent with the guide). `llms.txt` facts file. Town titles shortened to "Heating Engineer in <Town> | CA2".
+- Checks performed: all JSON-LD parses; `tools/seo.py` is idempotent (ran twice, no change); all 46 pages at 1440px and 390px, no JS errors, broken links or overflow.
+- Deployment: pushed to `main`.
+- Pending / hand-over: town list may not match where Callum works (Wix site says based in Burgess Hill; no page for Burgess Hill, Haywards Heath, Lewes). Awaiting Callum. Domain switch from Wix in progress (see chat); `llms.txt`, `tools/seo.py` BASE_URL and `tools/page_template.py` BASE_URL change at launch.
+
 ### 2026-12-15 Europe/London — Claude (grant wording)
 
 - Commit: included in this commit
