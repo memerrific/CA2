@@ -11,7 +11,7 @@ PHONE_TEL = "07507038346"
 WHATSAPP = "https://wa.me/447507038346"
 INSTAGRAM = "https://www.instagram.com/ca2plumbing/"
 LINKEDIN = "https://www.linkedin.com/in/callum-anscombe-5901591a3/"
-ASSET_VERSION = "20261215-2"
+ASSET_VERSION = "20261216-1"
 
 ICON_PHONE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>'
 ICON_CHAT = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>'
@@ -52,7 +52,7 @@ FOOTER = f"""<footer class="footer site-footer">
         </div>
         <div class="footer-service-columns">
           <div class="footer-service">
-            <div class="eyebrow">Mechanical &amp; electrical</div>
+            <div class="eyebrow">Heating systems &amp; design</div>
             <h3><a href="systems.html">Systems</a></h3>
             <ul>{_links([("System design &amp; specification", "systems.html"), ("Heat-loss calculations", "blog-heat-loss-calculations.html"), ("Pipe sizing &amp; hydraulics", "blog-pipe-sizing.html"), ("Heat pumps &amp; low-temperature systems", "heat-pumps.html"), ("Oil and electric boilers", "oil-boilers.html"), ("Plant rooms, cylinders &amp; thermal storage", "systems.html"), ("UFH, controls &amp; system wiring", "underfloor-heating.html"), ("Ventilation &amp; MVHR", "blog-mvhr.html")])}</ul>
           </div>
@@ -78,8 +78,8 @@ FOOTER = f"""<footer class="footer site-footer">
         </div>
       </section>
       <div class="site-footer-bar">
-        <a class="brand" href="index.html" aria-label="CA2 Mechanical &amp; Electrical home"><img class="brand-logo" src="assets/ca2-mechanical-electrical-logo.png" alt="CA2 Mechanical &amp; Electrical" loading="lazy" decoding="async" /></a>
-        <p>CA2 Mechanical &amp; Electrical is a trading name of CA2 Heating &amp; Plumbing Ltd. Registered in England and Wales, company no. 12029657. Registered office: 124 City Road, London, EC1V 2NX.</p>
+        <a class="brand" href="index.html" aria-label="CA2 Heating &amp; Plumbing home"><img class="brand-logo" src="assets/ca2-mechanical-electrical-logo.png" alt="CA2 Heating &amp; Plumbing" loading="lazy" decoding="async" /></a>
+        <p>CA2 Heating &amp; Plumbing Ltd. Registered in England and Wales, company no. 12029657. Registered office: 124 City Road, London, EC1V 2NX.</p>
         <nav aria-label="Footer"><a href="case-studies.html">Projects</a><a href="blog.html">Guides</a><a href="faq.html">FAQs</a><a href="about.html">About</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="cookies.html">Cookies</a></nav>
       </div>
     </footer>"""
@@ -88,11 +88,6 @@ FOOTER = f"""<footer class="footer site-footer">
 def apply(path):
     s = open(path, encoding="utf-8").read()
     o = s
-
-    # Brand name in page titles (the legal company name, with "Ltd", is left alone).
-    s = re.sub(r"CA2 Heating (&amp;|&) Plumbing(?! Ltd)", r"CA2 Mechanical \1 Electrical", s)
-    s = s.replace("CA2 Mechanical &amp; Electrical Services", "CA2 Mechanical &amp; Electrical")
-    s = s.replace("CA2 Mechanical & Electrical Services", "CA2 Mechanical & Electrical")
 
     # Phone + WhatsApp in the header.
     if 'class="nav-phone"' not in s:

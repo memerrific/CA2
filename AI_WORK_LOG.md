@@ -23,6 +23,21 @@ After making any change:
 ## Entry template
 
 ```text
+### 2026-12-16 Europe/London — Claude (launch: rebrand, domain, indexing)
+
+- Commit: included in this commit
+- Files changed: every page, `CNAME`, `robots.txt`, `llms.txt`, `sitemap.xml`, `script.js`, `feed.js`, `README.md`, `tools/site_shared.py`, `tools/seo.py`, `tools/build_sitemap.py`, `tools/build_towns.py`, `tools/build_services.py`, `tools/build_redirects.py` (new), redirect pages `services.html`, `tests.html`, `gallery.html`, `reviews.html`, `service-page/*.html` (new)
+- Completed:
+  - Rebrand decided by Callum: the business is "CA2 Heating & Plumbing" (CA2 Heating & Plumbing Ltd). All "CA2 Mechanical & Electrical" text replaced; nav item "Mechanical & Electrical" is now "Heating Systems"; Systems page title "Heating & Mechanical Systems in Sussex". Removed the rule in `tools/site_shared.py` that rewrote "CA2 Heating & Plumbing" back to "Mechanical & Electrical". The logo image still says Mechanical & Electrical (Callum to replace).
+  - Launch: all URLs now https://www.ca2plumbing.com/; `CNAME` set to www.ca2plumbing.com (was apex; canonicals, sitemap and robots already used www, matching the old Wix site). noindex removed from all pages except 404, thank-you and redirect pages. DNS confirmed: apex A records to GitHub, www CNAME to memerrific.github.io, Google MX untouched.
+  - Redirect pages for old Wix URLs (/services, /tests, /gallery, /reviews, /service-page/boiler-service, /service-page/service-diagnostics). 404 page uses `<base href="/">` so its assets load on nested paths.
+  - Booking page: removed "mock calendar", "Demonstration", "Prototype" wording; slots are described as preferred times, confirmed by CA2; fallback phone/email shown under the send button.
+  - Service and town page trust lists now match the homepage (no "Reply within one working day").
+  - robots.txt explicitly allows Googlebot, Google-Extended (Gemini), Bingbot and AI assistants; business JSON-LD now includes Burgess Hill, West Sussex (from the old Wix site).
+- Checks performed: all generators re-run, only intended diffs; JSON-LD parses on every page; 45 pages at 1440px and 390px with no errors, broken links or overflow.
+- Deployment: pushed to `main`.
+- Pending / hand-over: Callum to confirm GitHub Settings → Pages shows www.ca2plumbing.com and tick "Enforce HTTPS" once the certificate is issued; submit sitemap in Search Console; update Google Business Profile name/website; new logo image; town list vs Burgess Hill base.
+
 ### 2026-12-15 Europe/London — Claude (SEO, AEO, GEO)
 
 - Commit: included in this commit

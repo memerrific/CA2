@@ -10,7 +10,7 @@ document.querySelector(".menu")?.addEventListener("click", () => {
   n.style.flexDirection = "column";
 });
 
-const siteOrigin = "https://memerrific.github.io/CA2";
+const siteOrigin = "https://www.ca2plumbing.com";
 const sitePath = location.pathname.replace(/^\/CA2(?=\/|$)/, "") || "/";
 const robotsMeta = document.querySelector('meta[name="robots"]')?.content || "";
 if (!robotsMeta.includes("noindex")) {
@@ -48,7 +48,7 @@ const imageSlotMap = {
   },
   "systems.html": {
     selector: ".split > img",
-    labels: ["Mechanical & Electrical 1"],
+    labels: ["Heating Systems 1"],
   },
   "plumbing.html": {
     selector: ".split > img",
@@ -273,7 +273,7 @@ if (primaryLinks) {
     <div class="nav-dropdown">
       <button type="button">Services</button>
       <div class="nav-menu">
-        <a href="systems.html">Mechanical &amp; Electrical</a>
+        <a href="systems.html">Heating Systems</a>
         <a href="plumbing.html">Plumbing &amp; Heating</a>
         <a href="renovations.html">Renovations &amp; Interiors</a>
         <a href="heat-pumps.html">Heat pumps</a>
@@ -302,7 +302,7 @@ if (primaryLinks) {
 }
 
 const breadcrumbLabels = {
-  "systems.html": "Mechanical & Electrical",
+  "systems.html": "Heating Systems",
   "plumbing.html": "Plumbing & Heating",
   "renovations.html": "Renovations & Interiors",
   "bathrooms-kitchens.html": "Bathrooms & Kitchens",
@@ -318,7 +318,7 @@ if (pageHero && !document.querySelector(".breadcrumb") && breadcrumbLabels[pageN
 
 
 if (document.querySelector(".status-page") && !document.querySelector("footer.footer")) {
-  document.body.insertAdjacentHTML("beforeend", '<footer class="footer slim-footer"><div class="footer-bottom"><a class="brand" href="index.html" aria-label="CA2 Mechanical & Electrical home"><img class="brand-logo" src="assets/ca2-mechanical-electrical-logo.png" alt="CA2 Mechanical & Electrical"></a><p>Heating, plumbing and mechanical systems across Sussex.</p><div class="legal">© CA2 Heating & Plumbing Ltd · Company no. 12029657<br><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="cookies.html">Cookies</a></div></div></footer>');
+  document.body.insertAdjacentHTML("beforeend", '<footer class="footer slim-footer"><div class="footer-bottom"><a class="brand" href="index.html" aria-label="CA2 Heating & Plumbing home"><img class="brand-logo" src="assets/ca2-mechanical-electrical-logo.png" alt="CA2 Heating & Plumbing"></a><p>Heating, plumbing and mechanical systems across Sussex.</p><div class="legal">© CA2 Heating & Plumbing Ltd · Company no. 12029657<br><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="cookies.html">Cookies</a></div></div></footer>');
 }
 
 if (!document.querySelector(".mobile-cta")) {

@@ -20,7 +20,7 @@ def last_modified(path):
 
 
 def main():
-    pages = sorted(p for p in glob.glob("*.html") if p not in EXCLUDE)
+    pages = sorted(p for p in glob.glob("*.html") if p not in EXCLUDE and 'http-equiv="refresh"' not in open(p).read())
     # Homepage first, then the rest alphabetically.
     pages.remove("index.html")
     pages.insert(0, "index.html")

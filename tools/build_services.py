@@ -145,7 +145,7 @@ def build():
             "@context": "https://schema.org",
             "@graph": [
                 {"@type": "Service", "name": plain(s["eyebrow"]), "description": s["description"],
-                 "provider": {"@type": "Plumber", "name": "CA2 Mechanical & Electrical", "telephone": "+447507038346", "url": BASE_URL},
+                 "provider": {"@type": "Plumber", "name": "CA2 Heating & Plumbing", "telephone": "+447507038346", "url": BASE_URL},
                  "areaServed": [{"@type": "AdministrativeArea", "name": "West Sussex"}, {"@type": "AdministrativeArea", "name": "East Sussex"}]},
                 {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in s["faqs"]]},
             ],
@@ -156,7 +156,7 @@ def build():
           <h1>{s['title']}</h1>
           <p>{s['lead']}</p>
           <div class="actions"><a class="btn primary" href="book.html">Start your heating upgrade</a><a class="btn secondary" href="tel:07507038346">Call 07507 038346</a></div>
-          <ul class="hero-trust"><li>OFTEC qualified</li><li>Heat Geek trained</li><li>Established 2019</li><li>East &amp; West Sussex</li></ul>
+          <ul class="hero-trust"><li>Established 2019</li><li>Heat Geek trained</li><li>Level 3 heat pump qualified</li><li>OFTEC certified</li><li>Unvented hot water (G3)</li><li>Water Regulations qualified</li></ul>
         </div>
       </section>
       <section class="light town-section">

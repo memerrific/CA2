@@ -134,7 +134,7 @@ def build():
             "@context": "https://schema.org", "@type": "Service",
             "name": f"Heating and plumbing in {plain}",
             "serviceType": "Heating engineer",
-            "provider": {"@type": "Plumber", "name": "CA2 Mechanical & Electrical", "telephone": "+447507038346", "url": BASE_URL},
+            "provider": {"@type": "Plumber", "name": "CA2 Heating & Plumbing", "telephone": "+447507038346", "url": BASE_URL},
             "areaServed": [{"@type": "City", "name": plain}] + [{"@type": "Place", "name": n} for n in d["nearby"]],
         })
         body = f"""      <section class="page-hero compact-hero town-hero">
@@ -143,7 +143,7 @@ def build():
           <h1>Heating engineer in {name}</h1>
           <p>{d['intro']}</p>
           <div class="actions"><a class="btn primary" href="book.html">Start your heating upgrade</a><a class="btn secondary" href="tel:07507038346">Call 07507 038346</a></div>
-          <ul class="hero-trust"><li>OFTEC qualified</li><li>Heat Geek trained</li><li>Established 2019</li><li>Reply within one working day</li></ul>
+          <ul class="hero-trust"><li>Established 2019</li><li>Heat Geek trained</li><li>Level 3 heat pump qualified</li><li>OFTEC certified</li><li>Unvented hot water (G3)</li><li>Water Regulations qualified</li></ul>
         </div>
       </section>
       <section class="light town-section">

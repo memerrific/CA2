@@ -23,8 +23,8 @@ BUSINESS_ID = BASE_URL + "#business"
 BUSINESS = {
     "@type": ["HVACBusiness", "Plumber"],
     "@id": BUSINESS_ID,
-    "name": "CA2 Mechanical & Electrical",
-    "alternateName": ["CA2 Heating & Plumbing", "CA2 Plumbing"],
+    "name": "CA2 Heating & Plumbing",
+    "alternateName": ["CA2 Plumbing", "CA2"],
     "legalName": "CA2 Heating & Plumbing Ltd",
     "description": (
         "Heating engineer and plumber in Sussex. CA2 designs and installs heating systems, "
@@ -36,6 +36,7 @@ BUSINESS = {
     "image": BASE_URL + "assets/plant-room-wide.jpg",
     "telephone": "+447507038346",
     "email": "enquiries@ca2plumbing.com",
+    "address": {"@type": "PostalAddress", "addressLocality": "Burgess Hill", "addressRegion": "West Sussex", "addressCountry": "GB"},
     "foundingDate": "2019",
     "founder": {"@type": "Person", "name": "Callum Anscombe", "jobTitle": "Founder", "sameAs": [LINKEDIN]},
     "areaServed": [
@@ -58,7 +59,7 @@ BUSINESS = {
     "sameAs": [INSTAGRAM, LINKEDIN],
 }
 
-PUBLISHER = {"@type": "Organization", "@id": BUSINESS_ID, "name": "CA2 Mechanical & Electrical",
+PUBLISHER = {"@type": "Organization", "@id": BUSINESS_ID, "name": "CA2 Heating & Plumbing",
              "logo": {"@type": "ImageObject", "url": BASE_URL + "assets/icon-512.png"}}
 
 ICONS = (
@@ -132,7 +133,7 @@ def article(page, s):
         "@type": "Article",
         "headline": text(h1.group(1)).rstrip("."),
         "description": html.unescape(desc.group(1)) if desc else "",
-        "author": {"@type": "Organization", "@id": BUSINESS_ID, "name": "CA2 Mechanical & Electrical"},
+        "author": {"@type": "Organization", "@id": BUSINESS_ID, "name": "CA2 Heating & Plumbing"},
         "publisher": PUBLISHER,
         "mainEntityOfPage": BASE_URL + page,
     }
@@ -146,12 +147,14 @@ def article(page, s):
 def main():
     for page in sorted(glob.glob("*.html")):
         s = open(page, encoding="utf-8").read()
+        if 'http-equiv="refresh"' in s:
+            continue  # forwarding page for an old address
         slug = page[:-5]
         graph = []
         if page == "index.html":
             s = OLD_BUSINESS_RE.sub("", s)
             graph.append(BUSINESS)
-            graph.append({"@type": "WebSite", "name": "CA2 Mechanical & Electrical", "url": BASE_URL, "publisher": {"@id": BUSINESS_ID}})
+            graph.append({"@type": "WebSite", "name": "CA2 Heating & Plumbing", "url": BASE_URL, "publisher": {"@id": BUSINESS_ID}})
         crumbs = breadcrumbs(s)
         if crumbs:
             graph.append(crumbs)

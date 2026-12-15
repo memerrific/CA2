@@ -31,7 +31,7 @@
             <div class="feed-dots" aria-hidden="true"></div>
           </div>
           <div class="feed-side">
-            <div class="feed-author"><img src="assets/ca2-mechanical-electrical-logo.png" alt="" /><div><strong>CA2 Mechanical &amp; Electrical</strong><span>Sussex</span></div></div>
+            <div class="feed-author"><img src="assets/ca2-mechanical-electrical-logo.png" alt="" /><div><strong>CA2 Heating &amp; Plumbing</strong><span>Sussex</span></div></div>
             <div class="feed-caption"></div>
             <time class="feed-date"></time>
             <div class="feed-post-nav">

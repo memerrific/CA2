@@ -451,8 +451,8 @@ def build():
         schema = json.dumps({
             "@context": "https://schema.org", "@type": "Article", "headline": g["title"],
             "description": g["description"], "image": BASE_URL + g["image"],
-            "author": {"@type": "Organization", "name": "CA2 Mechanical & Electrical"},
-            "publisher": {"@type": "Organization", "name": "CA2 Mechanical & Electrical"},
+            "author": {"@type": "Organization", "name": "CA2 Heating & Plumbing"},
+            "publisher": {"@type": "Organization", "name": "CA2 Heating & Plumbing"},
             "mainEntityOfPage": f"{BASE_URL}{g['slug']}.html",
         })
         body = f"""      <article class="guide">
