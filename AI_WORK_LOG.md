@@ -23,6 +23,13 @@ After making any change:
 ## Entry template
 
 ```text
+### 2026-12-16 Europe/London — Claude (insurance out of footer)
+
+- Commit: included in this commit
+- Files changed: `tools/site_shared.py`, `styles.css`, all pages (footer, asset version 20261216-4), `WEBSITE_ROADMAP.md`
+- Completed: Insurance line removed from the footer at Callum's request. Insurance stays on the About page (`about.html#insurance`), FAQ and llms.txt.
+- Deployment: pushed to `main`.
+
 ### 2026-12-16 Europe/London — Claude (insurance)
 
 - Commit: included in this commit

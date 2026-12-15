@@ -37,7 +37,7 @@ Keep CA2's charcoal-and-orange look and engineering-led tone. Don't copy Option'
 
 ## Insurance (Callum, December 2026)
 
-- [x] On the About page, footer, FAQ and llms.txt: public liability £2m, employer's liability £10m, professional indemnity £100,000, legal expenses £150,000, certificates on request.
+- [x] On the About page, FAQ and llms.txt (not the footer, Callum's choice): public liability £2m, employer's liability £10m, professional indemnity £100,000, legal expenses £150,000, certificates on request.
 - [ ] Swimming pool cover: add only once the policy is in place.
 - [ ] Update the figures when policies renew or change.
 
