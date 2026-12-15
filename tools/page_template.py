@@ -32,7 +32,7 @@ def page(*, slug, title, description, body, crumbs, schema=None, image="assets/p
         <a class="brand" href="index.html" aria-label="CA2 Heating &amp; Plumbing home"><img class="brand-logo" src="assets/ca2-mechanical-electrical-logo.png" alt="CA2 Heating &amp; Plumbing" /></a>
         <div class="links"><a href="index.html">Home</a><a href="systems.html">Services</a><a href="case-studies.html">Projects</a><a href="blog.html">Guides</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
         <button class="menu" aria-label="Open menu">☰</button>
-        <div class="nav-actions">{HEADER_CONTACT}<a class="cta" href="book.html">Book a service</a></div>
+        <div class="nav-actions">{HEADER_CONTACT}<a class="cta" href="contact.html#enquiry">Make an enquiry</a></div>
       </nav>
     </header>
     <main>
@@ -40,7 +40,7 @@ def page(*, slug, title, description, body, crumbs, schema=None, image="assets/p
 {body}
     </main>
     {FOOTER}
-    <a class="mobile-cta" href="book.html">Book a service</a>
+    <a class="mobile-cta" href="contact.html#enquiry">Make an enquiry</a>
     <script src="script.js?v={ASSET_VERSION}"></script>{"".join(f'<script src="{x}?v={ASSET_VERSION}"></script>' for x in scripts)}
   </body>
 </html>

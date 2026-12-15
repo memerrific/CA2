@@ -8,7 +8,7 @@ import subprocess
 
 SITE_URL = "https://www.ca2plumbing.com/"
 # Pages that should not appear in search results.
-EXCLUDE = {"404.html", "thank-you.html"}
+EXCLUDE = {"404.html", "thank-you.html", "book.html"}
 
 
 def last_modified(path):

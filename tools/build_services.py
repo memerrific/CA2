@@ -155,7 +155,7 @@ def build():
           <div class="eyebrow">{s['eyebrow']}</div>
           <h1>{s['title']}</h1>
           <p>{s['lead']}</p>
-          <div class="actions"><a class="btn primary" href="book.html">Start your heating upgrade</a><a class="btn secondary" href="tel:07507038346">Call 07507 038346</a></div>
+          <div class="actions"><a class="btn primary" href="contact.html#enquiry">Start your heating upgrade</a><a class="btn secondary" href="tel:07507038346">Call 07507 038346</a></div>
           <ul class="hero-trust"><li>Established 2019</li><li>Heat Geek trained</li><li>Level 3 heat pump qualified</li><li>OFTEC certified</li><li>Unvented hot water (G3)</li><li>Water Regulations qualified</li></ul>
         </div>
       </section>
@@ -188,7 +188,7 @@ def build():
           </div>
         </div>
       </section>
-      <section class="seo-trust-strip"><div class="wrap"><strong>Ready to talk it through?</strong><span>Send the essentials today. We aim to reply within one working day.</span><a href="book.html">Book a service →</a></div></section>"""
+      <section class="seo-trust-strip"><div class="wrap"><strong>Ready to talk it through?</strong><span>Send the essentials today. We aim to reply within one working day.</span><a href="contact.html#enquiry">Make an enquiry →</a></div></section>"""
         out = page(slug=s["slug"], title=f"{s['meta_title']} | CA2", description=s["description"], body=body,
                    crumbs=[("Services", "systems.html"), (s["eyebrow"], None)], schema=schema, image=s["image"])
         open(f"{s['slug']}.html", "w", encoding="utf-8").write(out)

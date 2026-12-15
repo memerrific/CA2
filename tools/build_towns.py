@@ -142,7 +142,7 @@ def build():
           <div class="eyebrow">{d['county']}</div>
           <h1>Heating engineer in {name}</h1>
           <p>{d['intro']}</p>
-          <div class="actions"><a class="btn primary" href="book.html">Start your heating upgrade</a><a class="btn secondary" href="tel:07507038346">Call 07507 038346</a></div>
+          <div class="actions"><a class="btn primary" href="contact.html#enquiry">Start your heating upgrade</a><a class="btn secondary" href="tel:07507038346">Call 07507 038346</a></div>
           <ul class="hero-trust"><li>Established 2019</li><li>Heat Geek trained</li><li>Level 3 heat pump qualified</li><li>OFTEC certified</li><li>Unvented hot water (G3)</li><li>Water Regulations qualified</li></ul>
         </div>
       </section>
@@ -179,7 +179,7 @@ def build():
           </div>
         </div>
       </section>
-      <section class="seo-trust-strip"><div class="wrap"><strong>Work in {name}?</strong><span>Send the essentials today. We aim to reply within one working day.</span><a href="book.html">Book a service →</a></div></section>"""
+      <section class="seo-trust-strip"><div class="wrap"><strong>Work in {name}?</strong><span>Send the essentials today. We aim to reply within one working day.</span><a href="contact.html#enquiry">Make an enquiry →</a></div></section>"""
         html = page(slug=page_slug, title=f"Heating Engineer in {name} | CA2",
                     description=f"Heating, heat pumps, oil boilers, hot water and plumbing in {plain} and nearby. Designed and installed by CA2. Call 07507 038346.",
                     body=body, crumbs=[("Areas", None), (name, None)], schema=schema, image=d["image"])

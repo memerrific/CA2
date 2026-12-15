@@ -461,7 +461,7 @@ def build():
         <p class="guide-lead">{g['lead']}</p>
         <img src="{g['image']}" alt="{g['alt']}" loading="lazy" decoding="async" />
 {g['body']}
-        <div class="guide-cta"><h2>{g['cta_title']}</h2><p>{g['cta_text']}</p><a class="btn primary" href="book.html">{g['cta_button']}</a><a href="tel:07507038346">Or call 07507 038346</a></div>
+        <div class="guide-cta"><h2>{g['cta_title']}</h2><p>{g['cta_text']}</p><a class="btn primary" href="contact.html#enquiry">{g['cta_button']}</a><a href="tel:07507038346">Or call 07507 038346</a></div>
       </article>"""
         html = page(slug=g["slug"], title=f"{g['title']} | CA2 Sussex", description=g["description"],
                     body=body, crumbs=[("Guides", "blog.html"), (g["topic"], None)], schema=schema,

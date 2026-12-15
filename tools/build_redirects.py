@@ -15,8 +15,8 @@ REDIRECTS = {
     "tests.html": "systems.html",
     "gallery.html": "case-studies.html",
     "reviews.html": "about.html",
-    "service-page/boiler-service.html": "book.html",
-    "service-page/service-diagnostics.html": "book.html",
+    "service-page/boiler-service.html": "contact.html#enquiry",
+    "service-page/service-diagnostics.html": "contact.html#enquiry",
 }
 
 TEMPLATE = """<!doctype html>
@@ -24,7 +24,7 @@ TEMPLATE = """<!doctype html>
   <head>
     <meta charset="utf-8" />
     <title>Moved | CA2 Heating &amp; Plumbing</title>
-    <link rel="canonical" href="{url}" />
+    <link rel="canonical" href="{canonical}" />
     <meta http-equiv="refresh" content="0; url={url}" />
     <meta name="robots" content="noindex" />
   </head>
@@ -41,7 +41,7 @@ def main():
         if folder:
             os.makedirs(folder, exist_ok=True)
         with open(old, "w") as f:
-            f.write(TEMPLATE.format(url=BASE_URL + new))
+            f.write(TEMPLATE.format(url=BASE_URL + new, canonical=BASE_URL + new.split("#")[0]))
     print(f"redirects: {len(REDIRECTS)} pages")
 
 

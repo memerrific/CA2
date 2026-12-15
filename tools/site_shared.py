@@ -11,7 +11,7 @@ PHONE_TEL = "07507038346"
 WHATSAPP = "https://wa.me/447507038346"
 INSTAGRAM = "https://www.instagram.com/ca2plumbing/"
 LINKEDIN = "https://www.linkedin.com/in/callum-anscombe-5901591a3/"
-ASSET_VERSION = "20261216-1"
+ASSET_VERSION = "20261216-2"
 
 ICON_PHONE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>'
 ICON_CHAT = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>'
@@ -59,7 +59,7 @@ FOOTER = f"""<footer class="footer site-footer">
           <div class="footer-service">
             <div class="eyebrow">Plumbing &amp; heating</div>
             <h3><a href="plumbing.html">Installation &amp; support</a></h3>
-            <ul>{_links([("Full heating installations", "plumbing.html"), ("Boiler and system conversions", "blog-combi-conversion.html"), ("Unvented hot water", "blog-unvented-conversion.html"), ("Water pressure &amp; boosting", "water-pressure.html"), ("System cleaning", "blog-system-cleaning.html"), ("Bathrooms, kitchens &amp; renovations", "renovations.html"), ("Fault finding &amp; maintenance", "book.html")])}</ul>
+            <ul>{_links([("Full heating installations", "plumbing.html"), ("Boiler and system conversions", "blog-combi-conversion.html"), ("Unvented hot water", "blog-unvented-conversion.html"), ("Water pressure &amp; boosting", "water-pressure.html"), ("System cleaning", "blog-system-cleaning.html"), ("Bathrooms, kitchens &amp; renovations", "renovations.html"), ("Fault finding &amp; maintenance", "contact.html#enquiry")])}</ul>
           </div>
           <div class="footer-service">
             <div class="eyebrow">Areas we cover</div>
@@ -69,7 +69,7 @@ FOOTER = f"""<footer class="footer site-footer">
           <div class="footer-service contact-box">
             <div class="eyebrow">Contact CA2</div>
             <h3><a href="contact.html">Discuss a project</a></h3>
-            <ul>{_links([(PHONE_DISPLAY, f"tel:{PHONE_TEL}"), ("enquiries@ca2plumbing.com", "mailto:enquiries@ca2plumbing.com"), ("WhatsApp", WHATSAPP), ("Book a service", "book.html")])}</ul>
+            <ul>{_links([(PHONE_DISPLAY, f"tel:{PHONE_TEL}"), ("enquiries@ca2plumbing.com", "mailto:enquiries@ca2plumbing.com"), ("WhatsApp", WHATSAPP), ("Make an enquiry", "contact.html#enquiry")])}</ul>
             <div class="site-footer-social">
               <a href="{INSTAGRAM}" target="_blank" rel="noopener" aria-label="CA2 on Instagram">{ICON_INSTAGRAM}</a>
               <a href="{LINKEDIN}" target="_blank" rel="noopener" aria-label="CA2 on LinkedIn">{ICON_LINKEDIN}</a>

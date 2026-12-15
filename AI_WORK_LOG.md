@@ -23,6 +23,15 @@ After making any change:
 ## Entry template
 
 ```text
+### 2026-12-16 Europe/London — Claude (enquiry buttons, terms, UK English)
+
+- Commit: included in this commit
+- Files changed: every page, `script.js`, `contact.html`, `book.html`, `terms.html`, `cookies.html`, `tools/site_shared.py`, `tools/page_template.py`, `tools/build_*.py`, `tools/build_redirects.py`, `sitemap.xml`, `WEBSITE_ROADMAP.md`
+- Completed: All "Book a service" buttons are now "Make an enquiry" and every booking link goes to `contact.html#enquiry`; arriving with that hash loads the Tradify enquiry form straight away (cookie policy updated to match). `book.html` kept but noindex and out of the sitemap; old Wix booking URLs forward to the enquiry form. Terms page no longer says "Working draft" / "Drafting scope" / "Still to tailor": it now says it summarises how CA2 works and the full terms come with each written quotation. UK English check: no American spellings in visible text.
+- Checks performed: hero button → contact page with the Tradify iframe loaded; plain contact page still click-to-load; 45 pages at 1440px and 390px, no errors.
+- Deployment: pushed to `main`.
+- Pending / hand-over: insurance details (see roadmap); Terms page content is still a summary, Callum may want final terms checked by a solicitor.
+
 ### 2026-12-16 Europe/London — Claude (launch: rebrand, domain, indexing)
 
 - Commit: included in this commit

@@ -308,7 +308,7 @@ const breadcrumbLabels = {
   "bathrooms-kitchens.html": "Bathrooms & Kitchens",
   "about.html": "About",
   "contact.html": "Contact",
-  "book.html": "Book a service",
+  "book.html": "Booking request",
   "terms.html": "Terms & Conditions",
 };
 const pageHero = document.querySelector("main > .page-hero");
@@ -322,7 +322,7 @@ if (document.querySelector(".status-page") && !document.querySelector("footer.fo
 }
 
 if (!document.querySelector(".mobile-cta")) {
-  document.body.insertAdjacentHTML("beforeend", '<a class="mobile-cta" href="book.html">Book a service</a>');
+  document.body.insertAdjacentHTML("beforeend", '<a class="mobile-cta" href="contact.html#enquiry">Make an enquiry</a>');
 }
 
 document.querySelectorAll(".process-card").forEach((card) => {
@@ -361,6 +361,11 @@ document.querySelectorAll(".load-embed").forEach((button) => {
     container.querySelector(".embed-placeholder")?.remove();
   });
 });
+
+// "Make an enquiry" buttons link to contact.html#enquiry; open the form straight away.
+if (location.hash === "#enquiry") {
+  document.querySelector("#enquiry .load-embed")?.click();
+}
 
 const GA4_MEASUREMENT_ID = "";
 const analyticsConsentKey = "ca2_analytics_consent";
