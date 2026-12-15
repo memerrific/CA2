@@ -1,7 +1,7 @@
 """Page shell used by the generated guide and town pages."""
 from site_shared import ASSET_VERSION, FOOTER, HEADER_CONTACT
 
-BASE_URL = "https://memerrific.github.io/CA2/"
+BASE_URL = "https://www.ca2plumbing.com/"
 
 
 def page(*, slug, title, description, body, crumbs, schema=None, image="assets/plant-room-wide.jpg", scripts=()):
@@ -13,7 +13,7 @@ def page(*, slug, title, description, body, crumbs, schema=None, image="assets/p
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" /><meta name="robots" content="noindex,nofollow">
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content="{description}" />
     <link rel="canonical" href="{BASE_URL}{slug}.html" />
