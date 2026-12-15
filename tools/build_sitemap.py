@@ -1,13 +1,12 @@
 """Rebuild sitemap.xml from the HTML pages in the repo root.
 
 Run from the repo root:  python3 tools/build_sitemap.py
-Change SITE_URL when the site moves to the final domain, then re-run.
 lastmod comes from each page's last git commit date.
 """
 import glob
 import subprocess
 
-SITE_URL = "https://memerrific.github.io/CA2/"
+SITE_URL = "https://www.ca2plumbing.com/"
 # Pages that should not appear in search results.
 EXCLUDE = {"404.html", "thank-you.html"}
 
