@@ -37,14 +37,9 @@ Keep CA2's charcoal-and-orange look and engineering-led tone. Don't copy Option'
 
 ## Insurance (Callum, December 2026)
 
-To add to the About page (and a short line in the footer or trust list), aimed at companies and main contractors as well as homeowners. Needs the exact figures from the policy schedules before it goes live:
-
-- [ ] Public liability: limit of indemnity (e.g. £2m / £5m)
-- [ ] Employer's liability: limit (usually £10m)
-- [ ] Professional indemnity: limit (Callum: "up to a couple of hundred thousand", confirm exact figure)
-- [ ] Legal expenses cover
-- [ ] Insurer names (optional) and "certificates available on request"
-- [ ] Later: swimming pool cover, once taken out
+- [x] On the About page, footer, FAQ and llms.txt: public liability £2m, employer's liability £10m, professional indemnity £100,000, legal expenses £150,000, certificates on request.
+- [ ] Swimming pool cover: add only once the policy is in place.
+- [ ] Update the figures when policies renew or change.
 
 ## Later: only once it is true
 

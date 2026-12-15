@@ -23,6 +23,14 @@ After making any change:
 ## Entry template
 
 ```text
+### 2026-12-16 Europe/London — Claude (insurance)
+
+- Commit: included in this commit
+- Files changed: `about.html` (Insurance section `#insurance`, at-a-glance line), `faq.html` (question + FAQPage schema), `tools/site_shared.py` (footer line) and all pages, `llms.txt`, `styles.css`, `WEBSITE_ROADMAP.md`
+- Completed: Insurance from Callum: public liability £2m, employer's liability £10m, professional indemnity £100,000, legal expenses £150,000, certificates on request. Swimming pool cover not added (not yet held).
+- Checks performed: About page and footer at 1440px and 390px, no overflow; FAQ JSON-LD parses.
+- Deployment: pushed to `main`.
+
 ### 2026-12-16 Europe/London — Claude (enquiry buttons, terms, UK English)
 
 - Commit: included in this commit
