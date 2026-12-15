@@ -18,7 +18,7 @@ Keep CA2's charcoal-and-orange look and engineering-led tone. Don't copy Option'
 
 ## Fix now: things on the CA2 site that may over-promise
 
-- [ ] **"LCL Awards" logo in the footer of every page.** Callum's certificates are BPEC, OFTEC (via NICEIC) and Heat Geek. Remove it unless CA2 holds an LCL Awards qualification. *Needs Callum to confirm.*
+- [x] **"LCL Awards" logo**: confirmed, Callum is LCL approved. Keep it.
 - [ ] **Littlehampton town page, "Off-gas grants" card** (`tools/build_towns.py`). It reads as if CA2 can get customers the Boiler Upgrade Scheme grant. Reword to match `heat-pumps.html`: grants need an MCS-certified installer, and CA2 is working towards MCS.
 - [ ] **"Reply within one working day"** is still on the town pages. Keep it only if Callum can always meet it.
 - [ ] Service and town pages still have the old trust list. Bring them in line with the homepage (Established 2019, Heat Geek trained, Level 3 heat pump qualified, OFTEC certified, G3, Water Regulations).

@@ -23,6 +23,15 @@ After making any change:
 ## Entry template
 
 ```text
+### 2026-12-15 Europe/London — Claude (launch fixes)
+
+- Commit: included in this commit
+- Files changed: `styles.css`, `privacy.html`, `cookies.html`, `WEBSITE_ROADMAP.md`, `tools/site_shared.py` and all pages (asset version 20261215-1)
+- Completed: Plumbing page service cards now stack on phones and tablets (the `.plumbing-grid` three-column rule was overriding the mobile one-column rule, so cards ran off screen). Privacy and cookie policies no longer call the site "temporary"; review date 15 December 2026.
+- Decisions from Callum: booking stays as the demo for launch. LCL Awards logo stays (Callum is LCL approved). Production domain is ca2plumbing.com.
+- Checks performed: plumbing.html at 390, 768, 1024 and 1440px, no horizontal overflow.
+- Deployment: pushed to `main`.
+
 ### 2026-12-15 Europe/London — Claude (sitemap)
 
 - Commit: included in this commit

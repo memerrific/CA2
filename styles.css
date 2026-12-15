@@ -1580,7 +1580,8 @@ textarea {
   .trust-grid > div:first-child {
     grid-column: 1/-1;
   }
-  .feature-grid {
+  .feature-grid,
+  .feature-grid.plumbing-grid {
     grid-template-columns: 1fr;
   }
   .case-preview-grid, .article-grid { grid-template-columns: 1fr; }
