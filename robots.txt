@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-# This public preview uses page-level noindex directives until final launch.
+Sitemap: https://www.ca2plumbing.com/sitemap.xml
