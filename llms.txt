@@ -10,54 +10,54 @@
 - Qualifications: BPEC Level 3 Award in the Installation and Maintenance of Heat Pump Systems; OFTEC oil heating (assessed by NICEIC); BPEC Water Regulations & Byelaws; BPEC Vented and Unvented Hot Water Storage (G3); Heat Geek Modern System Design for Heating and Renewables; LCL Awards approved.
 - Heat pumps: CA2 is working towards its own MCS certification. It installs heat pumps through its partnership with Nu-Heat, who are MCS certified, so eligible customers can claim the Boiler Upgrade Scheme grant.
 - Gas and LPG appliance work is carried out and certified by Gas Safe registered engineers CA2 works with.
-- Contact: 07507 038346, enquiries@ca2plumbing.com, WhatsApp +44 7507 038346. Book online: https://memerrific.github.io/CA2/book.html
+- Contact: 07507 038346, enquiries@ca2plumbing.com, WhatsApp +44 7507 038346. Book online: https://www.ca2plumbing.com/book.html
 
 ## Services
 
-- [Heat Pump Design & Installation in Sussex](https://memerrific.github.io/CA2/heat-pumps.html): Air source heat pumps and low-temperature heating in Sussex, designed from a room-by-room heat-loss calculation with correctly sized radiators and pipework.
-- [Oil Boiler Service, Repair & Replacement in Sussex](https://memerrific.github.io/CA2/oil-boilers.html): OFTEC-qualified oil boiler servicing, fault finding and replacement across Sussex, including tanks, controls and planning a future move to a heat pump.
-- [Underfloor Heating Design & Installation in Sussex](https://memerrific.github.io/CA2/underfloor-heating.html): Water underfloor heating for extensions, renovations and new builds in Sussex, designed for screed or timber floors and for boilers or heat pumps.
-- [Water Pressure & Flow Improvements in Sussex](https://memerrific.github.io/CA2/water-pressure.html): Low water pressure and poor flow diagnosed and fixed in Sussex homes: supply testing, mains upgrades, accumulators, booster sets and unvented cylinders.
-- [Plumbing & Heating Services](https://memerrific.github.io/CA2/plumbing.html): Complete domestic plumbing and heating installations, upgrades and repairs across Sussex.
-- [Mechanical & Electrical Services in Sussex](https://memerrific.github.io/CA2/systems.html): Heating, renewable, oil, thermal storage, underfloor heating and controls systems across Sussex.
-- [Bathrooms & Kitchens](https://memerrific.github.io/CA2/bathrooms-kitchens.html): Bathroom, kitchen and wet-room plumbing installations across Sussex.
-- [House Renovations](https://memerrific.github.io/CA2/renovations.html): Coordinated heating and plumbing installations for renovations, extensions and whole-house projects.
+- [Heat Pump Design & Installation in Sussex](https://www.ca2plumbing.com/heat-pumps.html): Air source heat pumps and low-temperature heating in Sussex, designed from a room-by-room heat-loss calculation with correctly sized radiators and pipework.
+- [Oil Boiler Service, Repair & Replacement in Sussex](https://www.ca2plumbing.com/oil-boilers.html): OFTEC-qualified oil boiler servicing, fault finding and replacement across Sussex, including tanks, controls and planning a future move to a heat pump.
+- [Underfloor Heating Design & Installation in Sussex](https://www.ca2plumbing.com/underfloor-heating.html): Water underfloor heating for extensions, renovations and new builds in Sussex, designed for screed or timber floors and for boilers or heat pumps.
+- [Water Pressure & Flow Improvements in Sussex](https://www.ca2plumbing.com/water-pressure.html): Low water pressure and poor flow diagnosed and fixed in Sussex homes: supply testing, mains upgrades, accumulators, booster sets and unvented cylinders.
+- [Plumbing & Heating Services](https://www.ca2plumbing.com/plumbing.html): Complete domestic plumbing and heating installations, upgrades and repairs across Sussex.
+- [Mechanical & Electrical Services in Sussex](https://www.ca2plumbing.com/systems.html): Heating, renewable, oil, thermal storage, underfloor heating and controls systems across Sussex.
+- [Bathrooms & Kitchens](https://www.ca2plumbing.com/bathrooms-kitchens.html): Bathroom, kitchen and wet-room plumbing installations across Sussex.
+- [House Renovations](https://www.ca2plumbing.com/renovations.html): Coordinated heating and plumbing installations for renovations, extensions and whole-house projects.
 
 ## Guides
 
-- [Converting to a combi boiler: what to expect](https://memerrific.github.io/CA2/blog-combi-conversion.html): What changes when you switch to a combi boiler: the short wait for hot water, flow rates, showers, loft tanks and what to check before deciding.
-- [Combi Boiler or Unvented Cylinder?](https://memerrific.github.io/CA2/blog-combi-or-cylinder.html): Compare combi boilers and unvented cylinders for hot-water flow, simultaneous demand, space and recovery.
-- [Will a Combi Boiler Improve Water Pressure?](https://memerrific.github.io/CA2/blog-combi-pressure.html): Understand flow rate, pressure and hot-water delivery before converting to a combination boiler in Sussex.
-- [Self-balancing radiator valves (dynamic TRVs) explained](https://memerrific.github.io/CA2/blog-dynamic-trvs.html): How pre-settable and dynamic thermostatic radiator valves balance a heating system automatically, and why they matter for heat pumps and condensing boilers.
-- [Why Heat-Loss Calculations Matter](https://memerrific.github.io/CA2/blog-heat-loss-calculations.html): How room-by-room heat-loss calculations guide radiator, underfloor heating and heat-source design.
-- [Is Your Heating System Heat-Pump Ready?](https://memerrific.github.io/CA2/blog-heat-pump-ready.html): A practical guide to heat loss, radiator sizing, underfloor heating and flow temperature before a heat-pump installation.
-- [How a combi boiler works](https://memerrific.github.io/CA2/blog-how-combi-boilers-work.html): Inside a combination boiler: how it switches between heating and hot water, why it condenses, and what common faults mean.
-- [How a heat pump works](https://memerrific.github.io/CA2/blog-how-heat-pumps-work.html): How an air source heat pump moves heat from outdoor air into your home, what efficiency (COP) means, and why flow temperature matters so much.
-- [MVHR explained: ventilation, heat recovery and air changes](https://memerrific.github.io/CA2/blog-mvhr.html): How mechanical ventilation with heat recovery (MVHR) keeps an airtight home fresh while recovering heat, what air changes per hour means, and how a system is designed.
-- [What happens during an oil boiler service](https://memerrific.github.io/CA2/blog-oil-boiler-service.html): A step-by-step look at a full oil boiler service: burner strip-down, nozzle and filter replacement, cleaning, combustion testing and the checks on your tank and oil supply.
-- [Pipe sizing: why it matters for heat pumps](https://memerrific.github.io/CA2/blog-pipe-sizing.html): Why heat pumps need more water flow than boilers, how pipe size limits the heat a system can carry, and what that means for existing pipework.
-- [Do Radiators Need Changing for a Heat Pump?](https://memerrific.github.io/CA2/blog-radiator-sizing.html): How heat loss, radiator output and flow temperature determine whether radiators need upgrading for a heat pump.
-- [Does Your Heating System Need Cleaning?](https://memerrific.github.io/CA2/blog-system-cleaning.html): Signs of sludge and magnetite, when heating-system cleaning may help and why water treatment matters.
-- [Underfloor Heating: Screed vs Timber Floors](https://memerrific.github.io/CA2/blog-underfloor-heating.html): Compare underfloor heating approaches for screeded and suspended timber floors, including response and controls.
-- [Upgrading from a vented to an unvented cylinder](https://memerrific.github.io/CA2/blog-unvented-conversion.html): How an unvented cylinder gives mains-pressure showers, removes loft tanks and shower pumps, and what your water supply needs to make it work.
-- [Improving Water Pressure & Flow at Home](https://memerrific.github.io/CA2/blog-water-pressure-boosting.html): Understand mains flow, pressure, accumulator tanks and booster systems before choosing a water-pressure solution.
-- [Weather Compensation & Heating Curves Explained](https://memerrific.github.io/CA2/blog-weather-compensation.html): A plain-English guide to weather compensation, heating curves and lower flow temperatures.
+- [Converting to a combi boiler: what to expect](https://www.ca2plumbing.com/blog-combi-conversion.html): What changes when you switch to a combi boiler: the short wait for hot water, flow rates, showers, loft tanks and what to check before deciding.
+- [Combi Boiler or Unvented Cylinder?](https://www.ca2plumbing.com/blog-combi-or-cylinder.html): Compare combi boilers and unvented cylinders for hot-water flow, simultaneous demand, space and recovery.
+- [Will a Combi Boiler Improve Water Pressure?](https://www.ca2plumbing.com/blog-combi-pressure.html): Understand flow rate, pressure and hot-water delivery before converting to a combination boiler in Sussex.
+- [Self-balancing radiator valves (dynamic TRVs) explained](https://www.ca2plumbing.com/blog-dynamic-trvs.html): How pre-settable and dynamic thermostatic radiator valves balance a heating system automatically, and why they matter for heat pumps and condensing boilers.
+- [Why Heat-Loss Calculations Matter](https://www.ca2plumbing.com/blog-heat-loss-calculations.html): How room-by-room heat-loss calculations guide radiator, underfloor heating and heat-source design.
+- [Is Your Heating System Heat-Pump Ready?](https://www.ca2plumbing.com/blog-heat-pump-ready.html): A practical guide to heat loss, radiator sizing, underfloor heating and flow temperature before a heat-pump installation.
+- [How a combi boiler works](https://www.ca2plumbing.com/blog-how-combi-boilers-work.html): Inside a combination boiler: how it switches between heating and hot water, why it condenses, and what common faults mean.
+- [How a heat pump works](https://www.ca2plumbing.com/blog-how-heat-pumps-work.html): How an air source heat pump moves heat from outdoor air into your home, what efficiency (COP) means, and why flow temperature matters so much.
+- [MVHR explained: ventilation, heat recovery and air changes](https://www.ca2plumbing.com/blog-mvhr.html): How mechanical ventilation with heat recovery (MVHR) keeps an airtight home fresh while recovering heat, what air changes per hour means, and how a system is designed.
+- [What happens during an oil boiler service](https://www.ca2plumbing.com/blog-oil-boiler-service.html): A step-by-step look at a full oil boiler service: burner strip-down, nozzle and filter replacement, cleaning, combustion testing and the checks on your tank and oil supply.
+- [Pipe sizing: why it matters for heat pumps](https://www.ca2plumbing.com/blog-pipe-sizing.html): Why heat pumps need more water flow than boilers, how pipe size limits the heat a system can carry, and what that means for existing pipework.
+- [Do Radiators Need Changing for a Heat Pump?](https://www.ca2plumbing.com/blog-radiator-sizing.html): How heat loss, radiator output and flow temperature determine whether radiators need upgrading for a heat pump.
+- [Does Your Heating System Need Cleaning?](https://www.ca2plumbing.com/blog-system-cleaning.html): Signs of sludge and magnetite, when heating-system cleaning may help and why water treatment matters.
+- [Underfloor Heating: Screed vs Timber Floors](https://www.ca2plumbing.com/blog-underfloor-heating.html): Compare underfloor heating approaches for screeded and suspended timber floors, including response and controls.
+- [Upgrading from a vented to an unvented cylinder](https://www.ca2plumbing.com/blog-unvented-conversion.html): How an unvented cylinder gives mains-pressure showers, removes loft tanks and shower pumps, and what your water supply needs to make it work.
+- [Improving Water Pressure & Flow at Home](https://www.ca2plumbing.com/blog-water-pressure-boosting.html): Understand mains flow, pressure, accumulator tanks and booster systems before choosing a water-pressure solution.
+- [Weather Compensation & Heating Curves Explained](https://www.ca2plumbing.com/blog-weather-compensation.html): A plain-English guide to weather compensation, heating curves and lower flow temperatures.
 
 ## Areas
 
-- [Heating Engineer in Bognor Regis](https://memerrific.github.io/CA2/heating-engineer-bognor-regis.html): Heating, heat pumps, oil boilers, hot water and plumbing in Bognor Regis and nearby. Designed and installed by CA2. Call 07507 038346.
-- [Heating Engineer in Brighton & Hove](https://memerrific.github.io/CA2/heating-engineer-brighton-hove.html): Heating, heat pumps, oil boilers, hot water and plumbing in Brighton & Hove and nearby. Designed and installed by CA2. Call 07507 038346.
-- [Heating Engineer in Chichester](https://memerrific.github.io/CA2/heating-engineer-chichester.html): Heating, heat pumps, oil boilers, hot water and plumbing in Chichester and nearby. Designed and installed by CA2. Call 07507 038346.
-- [Heating Engineer in Crawley](https://memerrific.github.io/CA2/heating-engineer-crawley.html): Heating, heat pumps, oil boilers, hot water and plumbing in Crawley and nearby. Designed and installed by CA2. Call 07507 038346.
-- [Heating Engineer in Eastbourne](https://memerrific.github.io/CA2/heating-engineer-eastbourne.html): Heating, heat pumps, oil boilers, hot water and plumbing in Eastbourne and nearby. Designed and installed by CA2. Call 07507 038346.
-- [Heating Engineer in Horsham](https://memerrific.github.io/CA2/heating-engineer-horsham.html): Heating, heat pumps, oil boilers, hot water and plumbing in Horsham and nearby. Designed and installed by CA2. Call 07507 038346.
-- [Heating Engineer in Littlehampton](https://memerrific.github.io/CA2/heating-engineer-littlehampton.html): Heating, heat pumps, oil boilers, hot water and plumbing in Littlehampton and nearby. Designed and installed by CA2. Call 07507 038346.
-- [Heating Engineer in Shoreham-by-Sea](https://memerrific.github.io/CA2/heating-engineer-shoreham-by-sea.html): Heating, heat pumps, oil boilers, hot water and plumbing in Shoreham-by-Sea and nearby. Designed and installed by CA2. Call 07507 038346.
-- [Heating Engineer in Worthing](https://memerrific.github.io/CA2/heating-engineer-worthing.html): Heating, heat pumps, oil boilers, hot water and plumbing in Worthing and nearby. Designed and installed by CA2. Call 07507 038346.
+- [Heating Engineer in Bognor Regis](https://www.ca2plumbing.com/heating-engineer-bognor-regis.html): Heating, heat pumps, oil boilers, hot water and plumbing in Bognor Regis and nearby. Designed and installed by CA2. Call 07507 038346.
+- [Heating Engineer in Brighton & Hove](https://www.ca2plumbing.com/heating-engineer-brighton-hove.html): Heating, heat pumps, oil boilers, hot water and plumbing in Brighton & Hove and nearby. Designed and installed by CA2. Call 07507 038346.
+- [Heating Engineer in Chichester](https://www.ca2plumbing.com/heating-engineer-chichester.html): Heating, heat pumps, oil boilers, hot water and plumbing in Chichester and nearby. Designed and installed by CA2. Call 07507 038346.
+- [Heating Engineer in Crawley](https://www.ca2plumbing.com/heating-engineer-crawley.html): Heating, heat pumps, oil boilers, hot water and plumbing in Crawley and nearby. Designed and installed by CA2. Call 07507 038346.
+- [Heating Engineer in Eastbourne](https://www.ca2plumbing.com/heating-engineer-eastbourne.html): Heating, heat pumps, oil boilers, hot water and plumbing in Eastbourne and nearby. Designed and installed by CA2. Call 07507 038346.
+- [Heating Engineer in Horsham](https://www.ca2plumbing.com/heating-engineer-horsham.html): Heating, heat pumps, oil boilers, hot water and plumbing in Horsham and nearby. Designed and installed by CA2. Call 07507 038346.
+- [Heating Engineer in Littlehampton](https://www.ca2plumbing.com/heating-engineer-littlehampton.html): Heating, heat pumps, oil boilers, hot water and plumbing in Littlehampton and nearby. Designed and installed by CA2. Call 07507 038346.
+- [Heating Engineer in Shoreham-by-Sea](https://www.ca2plumbing.com/heating-engineer-shoreham-by-sea.html): Heating, heat pumps, oil boilers, hot water and plumbing in Shoreham-by-Sea and nearby. Designed and installed by CA2. Call 07507 038346.
+- [Heating Engineer in Worthing](https://www.ca2plumbing.com/heating-engineer-worthing.html): Heating, heat pumps, oil boilers, hot water and plumbing in Worthing and nearby. Designed and installed by CA2. Call 07507 038346.
 
 ## About
 
-- [About CA2](https://memerrific.github.io/CA2/about.html): background and qualifications
-- [Projects](https://memerrific.github.io/CA2/case-studies.html): photos of completed work
-- [FAQs](https://memerrific.github.io/CA2/faq.html)
-- [Contact](https://memerrific.github.io/CA2/contact.html)
+- [About CA2](https://www.ca2plumbing.com/about.html): background and qualifications
+- [Projects](https://www.ca2plumbing.com/case-studies.html): photos of completed work
+- [FAQs](https://www.ca2plumbing.com/faq.html)
+- [Contact](https://www.ca2plumbing.com/contact.html)
