@@ -23,6 +23,13 @@ After making any change:
 ## Entry template
 
 ```text
+### 2026-12-15 Europe/London — Claude (sitemap)
+
+- Commit: included in this commit
+- Files changed: `sitemap.xml`, `tools/build_sitemap.py` (new), `README.md`
+- Completed: Sitemap rebuilt from every page (44 pages; 404 and thank-you excluded). Nine pages were missing, including heat-pumps, oil-boilers, underfloor-heating, water-pressure and four guides. `tools/build_sitemap.py` now generates it; at launch change `SITE_URL` and re-run.
+- Deployment: pushed to `main`.
+
 ### 2026-11-05 Europe/London — Claude (reference review)
 
 - Commit: included in this commit
