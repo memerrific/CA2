@@ -23,6 +23,14 @@ After making any change:
 ## Entry template
 
 ```text
+### 2026-12-16 Europe/London — Claude (incorporated, no surname)
+
+- Commit: included in this commit
+- Files changed: `about.html`, `index.html`, service and town pages (regenerated), `tools/build_services.py`, `tools/build_towns.py`, `tools/seo.py`, `llms.txt`
+- Completed: "Established 2019" is now "Incorporated 2019" everywhere; 2019 is when the limited company was formed, and Callum worked as a sole trader (own jobs and subcontracting) before that. About intro says so. Callum's surname removed from the website (About at-a-glance shows "Founder: Callum"; schema founder and foundingDate removed; llms.txt "Founder: Callum"). Insurance row removed from the at-a-glance box (the Insurance section sits just below it).
+- Rules: do not use "established" or "founded" for 2019; do not put Callum's surname on the site. The footer LinkedIn icon still links to his personal profile (URL contains his surname): left in place pending Callum's decision.
+- Deployment: pushed to `main`.
+
 ### 2026-12-16 Europe/London — Claude (insurance out of footer)
 
 - Commit: included in this commit

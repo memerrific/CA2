@@ -143,7 +143,7 @@ def build():
           <h1>Heating engineer in {name}</h1>
           <p>{d['intro']}</p>
           <div class="actions"><a class="btn primary" href="contact.html#enquiry">Start your heating upgrade</a><a class="btn secondary" href="tel:07507038346">Call 07507 038346</a></div>
-          <ul class="hero-trust"><li>Established 2019</li><li>Heat Geek trained</li><li>Level 3 heat pump qualified</li><li>OFTEC certified</li><li>Unvented hot water (G3)</li><li>Water Regulations qualified</li></ul>
+          <ul class="hero-trust"><li>Incorporated 2019</li><li>Heat Geek trained</li><li>Level 3 heat pump qualified</li><li>OFTEC certified</li><li>Unvented hot water (G3)</li><li>Water Regulations qualified</li></ul>
         </div>
       </section>
       <section class="light town-section">

@@ -37,8 +37,6 @@ BUSINESS = {
     "telephone": "+447507038346",
     "email": "enquiries@ca2plumbing.com",
     "address": {"@type": "PostalAddress", "addressLocality": "Burgess Hill", "addressRegion": "West Sussex", "addressCountry": "GB"},
-    "foundingDate": "2019",
-    "founder": {"@type": "Person", "name": "Callum Anscombe", "jobTitle": "Founder", "sameAs": [LINKEDIN]},
     "areaServed": [
         {"@type": "AdministrativeArea", "name": "West Sussex"},
         {"@type": "AdministrativeArea", "name": "East Sussex"},
